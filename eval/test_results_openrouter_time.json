@@ -1,0 +1,436 @@
+{
+  "timestamp": "2025-11-25T11:16:58.912245",
+  "start_time": "2025-11-25T11:16:58.912245",
+  "end_time": "2025-11-25T11:22:30.866349",
+  "total_evaluation_time": 331.954,
+  "total_items_elapsed_time": 331.86,
+  "avg_time_per_item": 7.901,
+  "model": "google/gemini-2.5-flash",
+  "pdf_engine": "native",
+  "total_items": 42,
+  "correct_count": 31,
+  "error_count": 0,
+  "accuracy": 0.7380952380952381,
+  "results": [
+    {
+      "test_text": "Customers should pay for Cheque-book delivery (per cheque-book) By ordinary mail",
+      "expected_label": false,
+      "predicted_label": false,
+      "api_response": "false",
+      "is_correct": true,
+      "elapsed_time": 6.467,
+      "start_time": "2025-11-25T11:16:58.922349",
+      "end_time": "2025-11-25T11:17:05.389773"
+    },
+    {
+      "test_text": "If Super Ease account has no overdraft facility or if an overdraft exceeds its authorised limit (each occurrence), prevailing interest rate and handling charge will be 24% per annum plus HK$120 handling charge",
+      "expected_label": false,
+      "predicted_label": true,
+      "api_response": "true",
+      "is_correct": false,
+      "elapsed_time": 7.598,
+      "start_time": "2025-11-25T11:17:05.389773",
+      "end_time": "2025-11-25T11:17:12.987951"
+    },
+    {
+      "test_text": "For current of Hong Kong dollar, each cheque returned for other reasons need to pay HK$50",
+      "expected_label": true,
+      "predicted_label": true,
+      "api_response": "true",
+      "is_correct": true,
+      "elapsed_time": 9.732,
+      "start_time": "2025-11-25T11:17:12.989704",
+      "end_time": "2025-11-25T11:17:22.721399"
+    },
+    {
+      "test_text": "For all kinds of current,  Cheque-book delivery (per cheque-book) by registered mail should pay HK$25",
+      "expected_label": true,
+      "predicted_label": true,
+      "api_response": "true",
+      "is_correct": true,
+      "elapsed_time": 7.265,
+      "start_time": "2025-11-25T11:17:22.723205",
+      "end_time": "2025-11-25T11:17:29.988123"
+    },
+    {
+      "test_text": "The customers have to pay for the bank reference letter",
+      "expected_label": false,
+      "predicted_label": false,
+      "api_response": "false",
+      "is_correct": true,
+      "elapsed_time": 8.161,
+      "start_time": "2025-11-25T11:17:29.993482",
+      "end_time": "2025-11-25T11:17:38.154815"
+    },
+    {
+      "test_text": "The customers do not need to pay for banker's guarantee to issue a standard utility guarantee on behalf of a customer",
+      "expected_label": true,
+      "predicted_label": true,
+      "api_response": "true",
+      "is_correct": true,
+      "elapsed_time": 8.212,
+      "start_time": "2025-11-25T11:17:38.160697",
+      "end_time": "2025-11-25T11:17:46.373096"
+    },
+    {
+      "test_text": "Every customer should pay HK$90 for local and overseas courier service",
+      "expected_label": false,
+      "predicted_label": false,
+      "api_response": "false",
+      "is_correct": true,
+      "elapsed_time": 6.97,
+      "start_time": "2025-11-25T11:17:46.377977",
+      "end_time": "2025-11-25T11:17:53.348468"
+    },
+    {
+      "test_text": "Customers do not need to pay for bulk cheque deposit over 30 cheques",
+      "expected_label": false,
+      "predicted_label": true,
+      "api_response": "true",
+      "is_correct": false,
+      "elapsed_time": 7.861,
+      "start_time": "2025-11-25T11:17:53.352108",
+      "end_time": "2025-11-25T11:18:01.212669"
+    },
+    {
+      "test_text": "Customers should pay for lost of passbook",
+      "expected_label": false,
+      "predicted_label": false,
+      "api_response": "false",
+      "is_correct": true,
+      "elapsed_time": 7.982,
+      "start_time": "2025-11-25T11:18:01.212669",
+      "end_time": "2025-11-25T11:18:09.194318"
+    },
+    {
+      "test_text": "Due to damage to passbook or loss of chop, there is no need to pay for replace passbook",
+      "expected_label": true,
+      "predicted_label": false,
+      "api_response": "false",
+      "is_correct": false,
+      "elapsed_time": 8.348,
+      "start_time": "2025-11-25T11:18:09.197060",
+      "end_time": "2025-11-25T11:18:17.544688"
+    },
+    {
+      "test_text": "For current of Renminbi, each cheque returned due to insufficient funds/exceeding RMB cheque limit need to pay RMB100",
+      "expected_label": false,
+      "predicted_label": false,
+      "api_response": "false",
+      "is_correct": true,
+      "elapsed_time": 7.94,
+      "start_time": "2025-11-25T11:18:17.546188",
+      "end_time": "2025-11-25T11:18:25.486506"
+    },
+    {
+      "test_text": "If Home Owner's Overdraft accounts have no overdraft facility or if an overdraft exceeds its authorised limit (each occurrence), prevailing interest rate and handling charge will be HSBC Best Lending Rate + 6% per annum plus HK$120 handling charge",
+      "expected_label": false,
+      "predicted_label": false,
+      "api_response": "false",
+      "is_correct": true,
+      "elapsed_time": 8.008,
+      "start_time": "2025-11-25T11:18:25.490619",
+      "end_time": "2025-11-25T11:18:33.498146"
+    },
+    {
+      "test_text": "The payment for assisted overseas HSBC account opening is waived",
+      "expected_label": false,
+      "predicted_label": false,
+      "api_response": "false",
+      "is_correct": true,
+      "elapsed_time": 9.306,
+      "start_time": "2025-11-25T11:18:33.500154",
+      "end_time": "2025-11-25T11:18:42.806240"
+    },
+    {
+      "test_text": "Customers do not need to pay for bulk cheque deposit under 30 cheques",
+      "expected_label": true,
+      "predicted_label": true,
+      "api_response": "true",
+      "is_correct": true,
+      "elapsed_time": 8.505,
+      "start_time": "2025-11-25T11:18:42.808336",
+      "end_time": "2025-11-25T11:18:51.313040"
+    },
+    {
+      "test_text": "To any account with HSBC not using Bank's standard form (where accepted by the Bank), customers have to pay HK$150 per transaction",
+      "expected_label": true,
+      "predicted_label": true,
+      "api_response": "true",
+      "is_correct": true,
+      "elapsed_time": 8.357,
+      "start_time": "2025-11-25T11:18:51.316070",
+      "end_time": "2025-11-25T11:18:59.673404"
+    },
+    {
+      "test_text": "For HSBC Premier, issue/repurchase a cashier's order need to pay HK$100",
+      "expected_label": false,
+      "predicted_label": false,
+      "api_response": "false",
+      "is_correct": true,
+      "elapsed_time": 7.076,
+      "start_time": "2025-11-25T11:18:59.673404",
+      "end_time": "2025-11-25T11:19:06.749667"
+    },
+    {
+      "test_text": "For HSBC One, there is no need to pay for global transfer",
+      "expected_label": true,
+      "predicted_label": false,
+      "api_response": "false",
+      "is_correct": false,
+      "elapsed_time": 7.047,
+      "start_time": "2025-11-25T11:19:06.756501",
+      "end_time": "2025-11-25T11:19:13.803981"
+    },
+    {
+      "test_text": "The customers have to pay at least HK$60 to issue a special clearing memo for delivery to the cheque's draft's issuing bank",
+      "expected_label": true,
+      "predicted_label": true,
+      "api_response": "true",
+      "is_correct": true,
+      "elapsed_time": 8.7,
+      "start_time": "2025-11-25T11:19:13.804465",
+      "end_time": "2025-11-25T11:19:22.504133"
+    },
+    {
+      "test_text": "For Personal Customers, issue/repurchase a cashier's order need to pay HK$65",
+      "expected_label": true,
+      "predicted_label": false,
+      "api_response": "false",
+      "is_correct": false,
+      "elapsed_time": 7.09,
+      "start_time": "2025-11-25T11:19:22.507875",
+      "end_time": "2025-11-25T11:19:29.598073"
+    },
+    {
+      "test_text": "If AssetLink/Personal Overdraft/HSBC One/Personal Integrated Account has no overdraft facility or if an overdraft exceeds its authorised limit (each occurrence), prevailing interest rate and handling charge will be the HSBC Best Lending Rate + 8% per annum plus HK$100 handling charge ",
+      "expected_label": false,
+      "predicted_label": true,
+      "api_response": "true",
+      "is_correct": false,
+      "elapsed_time": 6.849,
+      "start_time": "2025-11-25T11:19:29.599549",
+      "end_time": "2025-11-25T11:19:36.448469"
+    },
+    {
+      "test_text": "If Revolving Credit Facility account has no overdraft facility or if an overdraft exceeds its authorised limit (each occurrence), the handling charge will be HK$120",
+      "expected_label": true,
+      "predicted_label": true,
+      "api_response": "true",
+      "is_correct": true,
+      "elapsed_time": 8.126,
+      "start_time": "2025-11-25T11:19:36.452651",
+      "end_time": "2025-11-25T11:19:44.578472"
+    },
+    {
+      "test_text": "Each autoPay instruction returned as a result of insufficient funds should pay HK$150",
+      "expected_label": true,
+      "predicted_label": true,
+      "api_response": "true",
+      "is_correct": true,
+      "elapsed_time": 7.007,
+      "start_time": "2025-11-25T11:19:44.580595",
+      "end_time": "2025-11-25T11:19:51.587468"
+    },
+    {
+      "test_text": "If US dollar current account has no overdraft facility or if an overdraft exceeds its authorised limit (each occurrence), prevailing interest rate and handling charge will be HSBC USD Best Lending Rate + 6% per annum plus HK$120 handling charge",
+      "expected_label": true,
+      "predicted_label": true,
+      "api_response": "true",
+      "is_correct": true,
+      "elapsed_time": 6.762,
+      "start_time": "2025-11-25T11:19:51.589467",
+      "end_time": "2025-11-25T11:19:58.351456"
+    },
+    {
+      "test_text": "The charges of PayMe from HSBC are all free",
+      "expected_label": true,
+      "predicted_label": false,
+      "api_response": "false",
+      "is_correct": false,
+      "elapsed_time": 7.358,
+      "start_time": "2025-11-25T11:19:58.353967",
+      "end_time": "2025-11-25T11:20:05.711922"
+    },
+    {
+      "test_text": "Payment through Real Time Gross Settlement (RTGS) via HSBC branches is waived",
+      "expected_label": false,
+      "predicted_label": false,
+      "api_response": "false",
+      "is_correct": true,
+      "elapsed_time": 7.021,
+      "start_time": "2025-11-25T11:20:05.713596",
+      "end_time": "2025-11-25T11:20:12.734875"
+    },
+    {
+      "test_text": " Payment through Real Time Gross Settlement (RTGS) via HSBC Mobile Banking is waived",
+      "expected_label": true,
+      "predicted_label": true,
+      "api_response": "true",
+      "is_correct": true,
+      "elapsed_time": 6.833,
+      "start_time": "2025-11-25T11:20:12.736486",
+      "end_time": "2025-11-25T11:20:19.569050"
+    },
+    {
+      "test_text": "For current of Hong Kong dollar, stopping payment order for e-Cheque (each stop via HSBC Internet Banking) need to pay HK$150",
+      "expected_label": false,
+      "predicted_label": true,
+      "api_response": "true",
+      "is_correct": false,
+      "elapsed_time": 8.003,
+      "start_time": "2025-11-25T11:20:19.569050",
+      "end_time": "2025-11-25T11:20:27.572440"
+    },
+    {
+      "test_text": "For Personal Customer, setting up or amending each autoPay instruction via HSBC Mobile Banking have to pay HK$30",
+      "expected_label": false,
+      "predicted_label": false,
+      "api_response": "false",
+      "is_correct": true,
+      "elapsed_time": 7.989,
+      "start_time": "2025-11-25T11:20:27.578218",
+      "end_time": "2025-11-25T11:20:35.567003"
+    },
+    {
+      "test_text": "HSBC One has to pay US$20 for each emergency encashment services request",
+      "expected_label": false,
+      "predicted_label": false,
+      "api_response": "false",
+      "is_correct": true,
+      "elapsed_time": 9.829,
+      "start_time": "2025-11-25T11:20:35.567003",
+      "end_time": "2025-11-25T11:20:45.395858"
+    },
+    {
+      "test_text": "If HSBC Premier/HSBC Jade accounts have no overdraft facility or if an overdraft exceeds its authorised limit (each occurrence), prevailing interest rate and handling charge will be the HSBC Best Lending Rate + 8% per annum plus HK$100 handling charge",
+      "expected_label": true,
+      "predicted_label": true,
+      "api_response": "true",
+      "is_correct": true,
+      "elapsed_time": 7.87,
+      "start_time": "2025-11-25T11:20:45.395858",
+      "end_time": "2025-11-25T11:20:53.265919"
+    },
+    {
+      "test_text": "Payment through Real Time Gross Settlement (RTGS) via HSBC Internet Banking is HK$200",
+      "expected_label": false,
+      "predicted_label": false,
+      "api_response": "false",
+      "is_correct": true,
+      "elapsed_time": 9.006,
+      "start_time": "2025-11-25T11:20:53.269154",
+      "end_time": "2025-11-25T11:21:02.274714"
+    },
+    {
+      "test_text": "Customers do not need to pay for set up, amend or suppress of each instruction via HSBC Internet Banking /HSBC Mobile Banking",
+      "expected_label": true,
+      "predicted_label": true,
+      "api_response": "true",
+      "is_correct": true,
+      "elapsed_time": 6.866,
+      "start_time": "2025-11-25T11:21:02.275926",
+      "end_time": "2025-11-25T11:21:09.141748"
+    },
+    {
+      "test_text": "For demand draft debited from an account with HSBC, each demand draft repurchased should pay HK$125 for HSBC Premier",
+      "expected_label": false,
+      "predicted_label": true,
+      "api_response": "true",
+      "is_correct": false,
+      "elapsed_time": 9.056,
+      "start_time": "2025-11-25T11:21:09.141748",
+      "end_time": "2025-11-25T11:21:18.197595"
+    },
+    {
+      "test_text": "The payment for applying overseas HSBC account online is waived",
+      "expected_label": true,
+      "predicted_label": true,
+      "api_response": "true",
+      "is_correct": true,
+      "elapsed_time": 8.379,
+      "start_time": "2025-11-25T11:21:18.197595",
+      "end_time": "2025-11-25T11:21:26.577069"
+    },
+    {
+      "test_text": "HSBC Jade have to pay for set up, amend or suppress of each instruction Via HSBC Branches",
+      "expected_label": false,
+      "predicted_label": false,
+      "api_response": "false",
+      "is_correct": true,
+      "elapsed_time": 7.079,
+      "start_time": "2025-11-25T11:21:26.577069",
+      "end_time": "2025-11-25T11:21:33.656540"
+    },
+    {
+      "test_text": "Via HSBC branches, personal integrated account should pay HK$10 for each gift cheque",
+      "expected_label": true,
+      "predicted_label": false,
+      "api_response": "false",
+      "is_correct": false,
+      "elapsed_time": 9.006,
+      "start_time": "2025-11-25T11:21:33.656540",
+      "end_time": "2025-11-25T11:21:42.662636"
+    },
+    {
+      "test_text": "To receive paper statements, personal customers need to pay HK$50 per customer p.a",
+      "expected_label": false,
+      "predicted_label": true,
+      "api_response": "true",
+      "is_correct": false,
+      "elapsed_time": 9.593,
+      "start_time": "2025-11-25T11:21:42.662636",
+      "end_time": "2025-11-25T11:21:52.255439"
+    },
+    {
+      "test_text": "For current of US dollar, stopping payment order for  e-Cheque (each stop via branches) need to pay HK$150",
+      "expected_label": true,
+      "predicted_label": true,
+      "api_response": "true",
+      "is_correct": true,
+      "elapsed_time": 6.877,
+      "start_time": "2025-11-25T11:21:52.260490",
+      "end_time": "2025-11-25T11:21:59.137693"
+    },
+    {
+      "test_text": "If Hong Kong dollar current / Hong Kong Dollar Statement Saving accounts have no overdraft facility or if an overdraft exceeds its authorised limit (each occurrence), prevailing interest rate and handling charge will be 24% per annum plus HK$120 handling charge ",
+      "expected_label": true,
+      "predicted_label": true,
+      "api_response": "true",
+      "is_correct": true,
+      "elapsed_time": 7.662,
+      "start_time": "2025-11-25T11:21:59.137693",
+      "end_time": "2025-11-25T11:22:06.800103"
+    },
+    {
+      "test_text": "For demand draft debited from an account with HSBC, each demand draft repurchased should pay HK$125 for Personal Integrated Account",
+      "expected_label": false,
+      "predicted_label": false,
+      "api_response": "false",
+      "is_correct": true,
+      "elapsed_time": 7.088,
+      "start_time": "2025-11-25T11:22:06.800103",
+      "end_time": "2025-11-25T11:22:13.887686"
+    },
+    {
+      "test_text": "To a third party account with HSBC using Bank's standard form not submitted at branch, HSBC One does not have to pay HK$150 per transaction",
+      "expected_label": false,
+      "predicted_label": false,
+      "api_response": "false",
+      "is_correct": true,
+      "elapsed_time": 7.807,
+      "start_time": "2025-11-25T11:22:13.887686",
+      "end_time": "2025-11-25T11:22:21.694631"
+    },
+    {
+      "test_text": "For current of Hong Kong dollar, stopping payment order for Paper Cheque(each or a series of stop/cancel stop payment) need to pay HK$150",
+      "expected_label": true,
+      "predicted_label": true,
+      "api_response": "true",
+      "is_correct": true,
+      "elapsed_time": 9.169,
+      "start_time": "2025-11-25T11:22:21.694631",
+      "end_time": "2025-11-25T11:22:30.863407"
+    }
+  ]
+}

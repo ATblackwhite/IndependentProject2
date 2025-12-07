@@ -1,0 +1,11 @@
+marker 转换正确率 if(准确率较低) 分析准确率较低 识别判定准确率较低的情况（将PDF source send to user）
+
+agent llm answer 准确性 (throught markdown)
+
+build prototype
+
+llm confidence(with markdown)
+
+the most difficult - judge 
+
+try use GenAI
